@@ -2,6 +2,7 @@
 
 Name: Kian Daveigh G. Estigoy
 Student ID: 2511051
+GitHub repo: https://github.com/kianqtyyy/InfoMan1.git
 
 ## Task 1 — INNER JOIN Basics
 
