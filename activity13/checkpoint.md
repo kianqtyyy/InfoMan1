@@ -1,6 +1,6 @@
 # INFOMAN1 Week 13 — Reproducibility & Verification Checkpoint
 
-**Name:** OBIEFULE DECLAN  
+**Name:** Estigoy Kian  
 **Student ID:** 2511051 
 
 ---
